@@ -240,6 +240,154 @@
                 "頂樓修繕",
                 "黑膠防水"
             ]
+        },
+        {
+            "id": "C20",
+            "title": "室內木紋磚地坪完工",
+            "category": "老屋翻新",
+            "location": "新化區",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/tiling/wood-grain-floor-tile-completed-2026.webp",
+            "images": [
+                "assets/images/projects/tiling/wood-grain-floor-tile-completed-2026.webp",
+                "assets/images/projects/tiling/wood-grain-corridor-tile-2026.webp"
+            ],
+            "description": "老屋室內與廊道木紋磚直拼翻新完工，接縫平整自然。",
+            "source_url": "https://www.facebook.com/share/p/1JvfWmTUuw/",
+            "tags": [
+                "老屋翻新",
+                "木紋磚",
+                "完工實案"
+            ]
+        },
+        {
+            "id": "C21",
+            "title": "乾濕分離浴室白磚花磚完工",
+            "category": "浴室工程",
+            "location": "白河區",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/bathroom/bathroom-blue-pattern-tile-completed-2026.webp",
+            "description": "乾濕分離浴室白亮面牆磚與藍白復古花磚地坪施作完工，門檻與排水位置收邊整齊。",
+            "source_url": "https://www.facebook.com/share/p/1JvfWmTUuw/",
+            "tags": [
+                "浴室翻修",
+                "藍白花磚",
+                "乾濕分離"
+            ]
+        },
+        {
+            "id": "C22",
+            "title": "復古星芒花磚大面積整平拼貼",
+            "category": "貼磚工程",
+            "location": "南區喜樹",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/tiling/star-pattern-floor-tile-leveling-2026.webp",
+            "description": "大面積復古星芒幾何花磚採用整平器精準對花施工，附詳細簽約報價單與五年保固。",
+            "warranty": "5 年",
+            "source_url": "https://www.facebook.com/share/p/1A1AHknWMQ/",
+            "tags": [
+                "貼磚工程",
+                "星芒花磚",
+                "整平器",
+                "保固五年"
+            ]
+        },
+        {
+            "id": "C23",
+            "title": "大尺寸石紋壁磚整平系統施工",
+            "category": "貼磚工程",
+            "location": "永康區",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/tiling/large-wall-tile-leveling-system-2026.webp",
+            "description": "米白大尺寸石紋壁磚以磁磚整平系統控制平整度與縫寬，附詳細簽約報價單與五年保固。",
+            "warranty": "5 年",
+            "source_url": "https://www.facebook.com/share/p/1A1AHknWMQ/",
+            "tags": [
+                "貼磚工程",
+                "大尺寸磁磚",
+                "整平系統",
+                "保固五年"
+            ]
+        },
+        {
+            "id": "C24",
+            "title": "圓柱底座磁磚弧形切圓收邊",
+            "category": "泥作工程",
+            "location": "東區",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/tiling/curved-column-base-tile-cutting-2026.webp",
+            "description": "洗石子圓柱底座周邊地磚精密弧形切圓放樣與密合收邊，附詳細簽約報價單與五年保固。",
+            "warranty": "5 年",
+            "source_url": "https://www.facebook.com/share/p/1A1AHknWMQ/",
+            "tags": [
+                "泥作工程",
+                "弧形切磚",
+                "收邊工藝",
+                "保固五年"
+            ]
+        },
+        {
+            "id": "C25",
+            "title": "浴室深灰石紋防滑地磚防水",
+            "category": "防水工程",
+            "location": "善化區",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/bathroom/bathroom-dark-slate-floor-tile-2026.webp",
+            "images": [
+                "assets/images/projects/bathroom/bathroom-dark-slate-floor-tile-2026.webp",
+                "assets/images/projects/bathroom/bathroom-grey-tile-leveling-process-2026.webp"
+            ],
+            "description": "針對防水層破損與膨共重做防水打底與深灰石紋防滑地磚，附詳細簽約報價單與五年保固。",
+            "warranty": "5 年",
+            "source_url": "https://www.facebook.com/share/p/1A1AHknWMQ/",
+            "tags": [
+                "防水工程",
+                "浴室防滑磚",
+                "膨共修繕",
+                "保固五年"
+            ]
+        },
+        {
+            "id": "C26",
+            "title": "浴室米色方磚地坪排水對縫",
+            "category": "水電工程",
+            "location": "仁德區",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/bathroom/bathroom-beige-floor-tile-2026.webp",
+            "description": "浴室米色方磚地坪配合馬桶管口與排水孔位置精準放樣對縫，附詳細簽約報價單與五年保固。",
+            "warranty": "5 年",
+            "source_url": "https://www.facebook.com/share/p/1A1AHknWMQ/",
+            "tags": [
+                "水電工程",
+                "管線放樣",
+                "排水對縫",
+                "保固五年"
+            ]
+        },
+        {
+            "id": "C27",
+            "title": "黑白灰六角花磚轉角拼貼",
+            "category": "居家修繕",
+            "location": "安平區",
+            "year": "2026",
+            "month": "12",
+            "image": "assets/images/projects/tiling/monochrome-hexagon-tile-wall-2026.webp",
+            "description": "局部牆面整修採用黑白灰六角花磚混搭轉角對花拼貼，附詳細簽約報價單與五年保固。",
+            "warranty": "5 年",
+            "source_url": "https://www.facebook.com/share/p/1A1AHknWMQ/",
+            "tags": [
+                "居家修繕",
+                "六角花磚",
+                "牆面整修",
+                "保固五年"
+            ]
         }
     ]
 }
