@@ -1,40 +1,17 @@
 /**
- * Wen-A Renovation (溫ㄟ宅修) - Base JavaScript
- * 處理導覽列、動畫、手機選單與案例輪播
+ * 溫ㄟ宅修 (Wen-A Renovation) - 共用互動腳本
+ * 處理 Lucide 圖示、導覽列滾動狀態、顯現動畫、手機選單、案例輪播與頁尾進場
+ * 注意：Tailwind CSS 已改由本地編譯產出 assets/css/main.css，設定檔位於 tailwind.config.js
  */
 
 document.addEventListener('DOMContentLoaded', () => {
 
-    // --- 1. Tailwind 配置 (配合 CDN) ---
-    if (typeof tailwind !== 'undefined') {
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'stone-paper': '#F9F8F6',
-                        'stone-dark': '#2C2C2C',
-                        'stone-light': '#888888',
-                        'wood-accent': '#B3A08D',
-                    },
-                    fontFamily: {
-                        sans: ['"Noto Sans TC"', '"Manrope"', 'sans-serif'],
-                        mono: ['"Manrope"', 'monospace'],
-                    },
-                    letterSpacing: {
-                        tighter: '-0.05em',
-                        widest: '0.15em',
-                    },
-                },
-            },
-        };
-    }
-
-    // --- 2. Lucide 圖示初始化 ---
+    // --- 1. Lucide 圖示初始化 ---
     if (typeof lucide !== 'undefined') {
         lucide.createIcons();
     }
 
-    // --- 3. 導覽列 (Navbar) 滾動效果 ---
+    // --- 2. 導覽列 (Navbar) 滾動效果 ---
     const navbar = document.getElementById('navbar');
     if (navbar) {
         const handleNavbarScroll = () => {
@@ -49,11 +26,11 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         };
 
-        window.addEventListener('scroll', handleNavbarScroll);
+        window.addEventListener('scroll', handleNavbarScroll, { passive: true });
         handleNavbarScroll(); // 初始化
     }
 
-    // --- 4. 滾動動畫 (Reveal Animations) ---
+    // --- 3. 滾動顯現動畫 (Reveal Animations) ---
     const revealObserver = new IntersectionObserver(
         (entries) => {
             entries.forEach(entry => {
@@ -67,7 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-    // --- 5. 手機選單 (Mobile Menu) ---
+    // --- 4. 手機選單 (Mobile Menu) ---
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     const bars = {
@@ -128,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (menuBtn) menuBtn.addEventListener('click', toggleMenu);
     window.toggleMenu = toggleMenu;
 
-    // --- 6. 案例輪播 (Cases Carousel) ---
+    // --- 5. 案例輪播 (Cases Carousel) ---
     const carousel = {
         track: document.getElementById('cases-track'),
         dotsContainer: document.getElementById('cases-dots'),
@@ -179,7 +156,7 @@ document.addEventListener('DOMContentLoaded', () => {
             carousel.prevBtn?.addEventListener('click', () => scrollToIndex(activeIdx - 1));
             carousel.nextBtn?.addEventListener('click', () => scrollToIndex(activeIdx + 1));
 
-            // 手動捲動時同步更新 dots
+            // 手動捲動時同步更新指示點
             carousel.track.addEventListener('scroll', () => {
                 const trackCenter = carousel.track.scrollLeft + carousel.track.clientWidth / 2;
                 let closestIdx = 0;
@@ -198,11 +175,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     activeIdx = closestIdx;
                     updateDots(activeIdx);
                 }
-            });
+            }, { passive: true });
         }
     }
 
-    // --- 7. 頁尾顯示效果 (Footer Reveal) ---
+    // --- 6. 頁尾顯示效果 (Footer Reveal) ---
     const footer = document.querySelector('footer');
     if (footer) {
         const footerObserver = new IntersectionObserver(

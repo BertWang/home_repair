@@ -1,7 +1,7 @@
 /* Google Fonts Import */
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap');
 
-/* Tailwind Custom Configuration (用於配合 CDN) */
+/* 設計變數 (與 tailwind.config.js 色彩設定同步) */
 :root {
     --bg-paper: #F9F8F6;
     --text-dark: #2C2C2C;
@@ -9,13 +9,20 @@
     --accent: #B3A08D;
 }
 
-/* Base Styles */
+/* 基礎排版與預留固定導覽列高度 */
 body {
     font-family: 'Noto Sans TC', sans-serif;
     background-color: var(--bg-paper);
     color: var(--text-dark);
     -webkit-font-smoothing: antialiased;
     font-feature-settings: "palt";
+    padding-top: 5rem; /* 80px */
+}
+
+@media (min-width: 768px) {
+    body {
+        padding-top: 6rem; /* 96px */
+    }
 }
 
 h1,
@@ -30,17 +37,18 @@ h4,
     font-family: 'Manrope', monospace;
 }
 
-/* Vertical Text Utility (日系直排) */
+/* 日系直排文字工具類 */
 .vertical-text {
     writing-mode: vertical-rl;
     text-orientation: mixed;
 }
 
-/* Smooth Reveal Animation */
+/* 捲動顯現動畫 (.reveal 搭配 base.js IntersectionObserver) */
 .reveal {
     opacity: 0;
     transform: translateY(30px);
-    transition: all 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+    animation: fadeInUp 0.8s ease forwards;
 }
 
 .reveal.active {
@@ -48,7 +56,7 @@ h4,
     transform: translateY(0);
 }
 
-/* Grayscale to Color Transition */
+/* 灰階轉彩色漸變效果 */
 .grayscale-transition {
     filter: grayscale(100%);
     transition: filter 1.5s ease, opacity 0.5s ease;
@@ -60,12 +68,7 @@ h4,
     filter: grayscale(0%) !important;
 }
 
-.vertical-text {
-    writing-mode: vertical-rl;
-    text-orientation: mixed;
-}
-
-/* Smooth Details Summary Marker */
+/* 隱藏 details 預設三角形箭頭 */
 details>summary {
     list-style: none;
 }
@@ -74,16 +77,16 @@ details>summary::-webkit-details-marker {
     display: none;
 }
 
+/* 隱藏捲軸 */
+.no-scrollbar {
+    scrollbar-width: none;
+}
+
 .no-scrollbar::-webkit-scrollbar {
     display: none;
 }
 
-.no-scrollbar {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-}
-
-/* Stagger Delays */
+/* 動畫延遲階梯 */
 .delay-100 {
     transition-delay: 100ms;
 }
@@ -96,7 +99,7 @@ details>summary::-webkit-details-marker {
     transition-delay: 300ms;
 }
 
-/* Custom Scrollbar */
+/* 自訂捲軸樣式 */
 ::-webkit-scrollbar {
     width: 6px;
 }
@@ -114,19 +117,7 @@ details>summary::-webkit-details-marker {
     background: #A8A29E;
 }
 
-body {
-    padding-top: 5rem;
-    /* 80px */
-}
-
-@media (min-width: 768px) {
-    body {
-        padding-top: 6rem;
-        /* 96px */
-    }
-}
-
-/* Hero Section */
+/* 首屏 Hero 區塊 */
 .hero-section {
     min-height: 100vh;
 }
@@ -139,7 +130,7 @@ body {
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
 
-/* Animation */
+/* 淡入上移關鍵影格 */
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -152,11 +143,7 @@ body {
     }
 }
 
-.reveal {
-    animation: fadeInUp 0.8s ease forwards;
-}
-
-/* Grids */
+/* 區塊格線系統 */
 .problems-grid,
 .solutions-grid,
 .cases-grid {
